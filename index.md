@@ -1,6 +1,6 @@
-# Calendário Menstrual
+# Tale Journey
 
-Official pages for the Calendário Menstrual application.
+Official pages for the Tale Journey application.
 
 ## Documents
 
